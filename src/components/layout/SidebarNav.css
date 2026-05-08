@@ -1,0 +1,126 @@
+/* SidebarNav.css */
+.sidebar {
+  height: 100vh;
+  width: 260px;
+  background-color: #0f172a; /* Azul Oxford */
+  color: #cbd5e1; /* Gris claro para texto */
+  display: flex;
+  flex-direction: column;
+  font-family: system-ui, -apple-system, sans-serif;
+  box-shadow: 4px 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 30px 24px;
+  border-bottom: 1px solid #1e293b;
+  margin-bottom: 16px;
+}
+
+.logo-icon {
+  background-color: #bef264; /* Verde Lima */
+  color: #0f172a;
+  padding: 8px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  letter-spacing: 0.5px;
+}
+
+.brand-accent {
+  color: #bef264;
+}
+
+.nav-list {
+  list-style: none;
+  padding: 0 16px;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1; /* Empuja el perfil hacia abajo */
+}
+
+.nav-item-link {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 16px;
+  text-decoration: none;
+  color: #cbd5e1;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.nav-item-link:hover {
+  background-color: rgba(30, 41, 59, 0.5);
+  color: white;
+}
+
+/* Estado activo */
+.nav-item-link.active {
+  background-color: #1e293b;
+  color: #bef264;
+  font-weight: 600;
+}
+
+.nav-item-link.active .nav-icon {
+  color: #bef264;
+}
+
+.nav-icon {
+  color: #94a3b8;
+  transition: color 0.2s ease;
+}
+
+.sidebar-footer {
+  padding: 16px;
+  border-top: 1px solid #1e293b;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.user-profile:hover {
+  background-color: #1e293b;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  background-color: #475569;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.user-info h4 {
+  margin: 0;
+  font-size: 0.875rem;
+  color: white;
+}
+
+.user-info p {
+  margin: 0;
+  font-size: 0.75rem;
+  color: #94a3b8;
+}
