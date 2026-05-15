@@ -3,7 +3,7 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import './App.css';
 import SidebarNav from './components/layout/SidebarNav';
 import InventoryPage from './pages/InventoryPage';
-
+import WarehousePage from './pages/WarehousePage';
 // Componente temporal para el Dashboard
 const DashboardPage = () => (
   <div>
@@ -34,7 +34,7 @@ function App() {
           <Routes>
             <Route path="/" element={<DashboardPage />} />
             <Route path="/inventario" element={<InventoryPage />} />
-            <Route path="/almacenes" element={<PlaceholderPage title="Almacenes" />} />
+            <Route path="/almacenes" element={<WarehousePage />} />
             <Route path="/envios" element={<PlaceholderPage title="Envíos" />} />
             <Route path="/ajustes" element={<PlaceholderPage title="Ajustes" />} />
           </Routes>
