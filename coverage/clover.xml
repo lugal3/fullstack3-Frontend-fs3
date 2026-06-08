@@ -1,15 +1,117 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1778830055727" clover="3.2.0">
-  <project timestamp="1778830055727" name="All files">
-    <metrics statements="3" coveredstatements="3" conditionals="2" coveredconditionals="1" methods="2" coveredmethods="2" elements="7" coveredelements="6" complexity="0" loc="3" ncloc="3" packages="1" files="2" classes="2"/>
-    <file name="ProductTable.css" path="C:\Users\B\fullstack3-Frontend-fs3\src\components\ui\ProductTable.css">
-      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
-    </file>
-    <file name="ProductTable.jsx" path="C:\Users\B\fullstack3-Frontend-fs3\src\components\ui\ProductTable.jsx">
-      <metrics statements="3" coveredstatements="3" conditionals="2" coveredconditionals="1" methods="2" coveredmethods="2"/>
-      <line num="7" count="1" type="stmt"/>
-      <line num="8" count="3" type="stmt"/>
-      <line num="22" count="4" type="stmt"/>
-    </file>
+<coverage generated="1780896951954" clover="3.2.0">
+  <project timestamp="1780896951954" name="All files">
+    <metrics statements="63" coveredstatements="63" conditionals="21" coveredconditionals="18" methods="18" coveredmethods="18" elements="102" coveredelements="99" complexity="0" loc="63" ncloc="63" packages="5" files="11" classes="11"/>
+    <package name="components.layout">
+      <metrics statements="6" coveredstatements="6" conditionals="2" coveredconditionals="2" methods="3" coveredmethods="3"/>
+      <file name="SidebarNav.css" path="C:\Users\B\Documents\fullstack3-Frontend-fs3-1\src\components\layout\SidebarNav.css">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+      </file>
+      <file name="SidebarNav.jsx" path="C:\Users\B\Documents\fullstack3-Frontend-fs3-1\src\components\layout\SidebarNav.jsx">
+        <metrics statements="6" coveredstatements="6" conditionals="2" coveredconditionals="2" methods="3" coveredmethods="3"/>
+        <line num="6" count="1" type="stmt"/>
+        <line num="8" count="1" type="stmt"/>
+        <line num="16" count="1" type="stmt"/>
+        <line num="29" count="5" type="stmt"/>
+        <line num="30" count="5" type="stmt"/>
+        <line num="35" count="5" type="cond" truecount="2" falsecount="0"/>
+      </file>
+    </package>
+    <package name="components.ui">
+      <metrics statements="5" coveredstatements="5" conditionals="3" coveredconditionals="2" methods="4" coveredmethods="4"/>
+      <file name="ErrorMessage.jsx" path="C:\Users\B\Documents\fullstack3-Frontend-fs3-1\src\components\ui\ErrorMessage.jsx">
+        <metrics statements="1" coveredstatements="1" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="2" count="3" type="stmt"/>
+      </file>
+      <file name="ProductTable.css" path="C:\Users\B\Documents\fullstack3-Frontend-fs3-1\src\components\ui\ProductTable.css">
+        <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+      </file>
+      <file name="ProductTable.jsx" path="C:\Users\B\Documents\fullstack3-Frontend-fs3-1\src\components\ui\ProductTable.jsx">
+        <metrics statements="3" coveredstatements="3" conditionals="2" coveredconditionals="1" methods="2" coveredmethods="2"/>
+        <line num="7" count="1" type="stmt"/>
+        <line num="8" count="3" type="stmt"/>
+        <line num="22" count="4" type="stmt"/>
+      </file>
+      <file name="Spinner.jsx" path="C:\Users\B\Documents\fullstack3-Frontend-fs3-1\src\components\ui\Spinner.jsx">
+        <metrics statements="1" coveredstatements="1" conditionals="1" coveredconditionals="1" methods="1" coveredmethods="1"/>
+        <line num="2" count="4" type="stmt"/>
+      </file>
+    </package>
+    <package name="hooks">
+      <metrics statements="28" coveredstatements="28" conditionals="4" coveredconditionals="2" methods="6" coveredmethods="6"/>
+      <file name="useProducts.js" path="C:\Users\B\Documents\fullstack3-Frontend-fs3-1\src\hooks\useProducts.js">
+        <metrics statements="14" coveredstatements="14" conditionals="2" coveredconditionals="1" methods="3" coveredmethods="3"/>
+        <line num="5" count="5" type="stmt"/>
+        <line num="6" count="5" type="stmt"/>
+        <line num="7" count="5" type="stmt"/>
+        <line num="9" count="5" type="stmt"/>
+        <line num="10" count="3" type="stmt"/>
+        <line num="11" count="3" type="stmt"/>
+        <line num="12" count="3" type="stmt"/>
+        <line num="13" count="3" type="stmt"/>
+        <line num="14" count="1" type="stmt"/>
+        <line num="15" count="1" type="stmt"/>
+        <line num="17" count="1" type="cond" truecount="1" falsecount="1"/>
+        <line num="19" count="2" type="stmt"/>
+        <line num="23" count="3" type="stmt"/>
+        <line num="26" count="5" type="stmt"/>
+      </file>
+      <file name="useWarehouses.js" path="C:\Users\B\Documents\fullstack3-Frontend-fs3-1\src\hooks\useWarehouses.js">
+        <metrics statements="14" coveredstatements="14" conditionals="2" coveredconditionals="1" methods="3" coveredmethods="3"/>
+        <line num="5" count="5" type="stmt"/>
+        <line num="6" count="5" type="stmt"/>
+        <line num="7" count="5" type="stmt"/>
+        <line num="9" count="5" type="stmt"/>
+        <line num="10" count="3" type="stmt"/>
+        <line num="11" count="3" type="stmt"/>
+        <line num="12" count="3" type="stmt"/>
+        <line num="13" count="3" type="stmt"/>
+        <line num="14" count="1" type="stmt"/>
+        <line num="15" count="1" type="stmt"/>
+        <line num="17" count="1" type="cond" truecount="1" falsecount="1"/>
+        <line num="19" count="2" type="stmt"/>
+        <line num="23" count="3" type="stmt"/>
+        <line num="26" count="5" type="stmt"/>
+      </file>
+    </package>
+    <package name="pages">
+      <metrics statements="9" coveredstatements="9" conditionals="8" coveredconditionals="8" methods="3" coveredmethods="3"/>
+      <file name="InventoryPage.jsx" path="C:\Users\B\Documents\fullstack3-Frontend-fs3-1\src\pages\InventoryPage.jsx">
+        <metrics statements="4" coveredstatements="4" conditionals="4" coveredconditionals="4" methods="1" coveredmethods="1"/>
+        <line num="7" count="3" type="stmt"/>
+        <line num="9" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="10" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="12" count="1" type="stmt"/>
+      </file>
+      <file name="WarehousePage.jsx" path="C:\Users\B\Documents\fullstack3-Frontend-fs3-1\src\pages\WarehousePage.jsx">
+        <metrics statements="5" coveredstatements="5" conditionals="4" coveredconditionals="4" methods="2" coveredmethods="2"/>
+        <line num="6" count="3" type="stmt"/>
+        <line num="8" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="9" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="11" count="1" type="stmt"/>
+        <line num="25" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="services">
+      <metrics statements="15" coveredstatements="15" conditionals="4" coveredconditionals="4" methods="2" coveredmethods="2"/>
+      <file name="productService.js" path="C:\Users\B\Documents\fullstack3-Frontend-fs3-1\src\services\productService.js">
+        <metrics statements="15" coveredstatements="15" conditionals="4" coveredconditionals="4" methods="2" coveredmethods="2"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="4" count="3" type="stmt"/>
+        <line num="5" count="3" type="stmt"/>
+        <line num="7" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="9" count="1" type="stmt"/>
+        <line num="12" count="1" type="stmt"/>
+        <line num="14" count="2" type="stmt"/>
+        <line num="16" count="2" type="stmt"/>
+        <line num="21" count="3" type="stmt"/>
+        <line num="22" count="3" type="stmt"/>
+        <line num="24" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="25" count="1" type="stmt"/>
+        <line num="28" count="1" type="stmt"/>
+        <line num="30" count="2" type="stmt"/>
+        <line num="31" count="2" type="stmt"/>
+      </file>
+    </package>
   </project>
 </coverage>

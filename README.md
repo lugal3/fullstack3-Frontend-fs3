@@ -1,16 +1,19 @@
-# React + Vite
+# SmartLogix - Frontend (Microservicios)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este es el cliente web para el sistema de logística, conectado a un BFF (Backend For Frontend).
 
-Currently, two official plugins are available:
+## Instalación
+1. Clonar el repositorio.
+2. Ejecutar `npm install` para instalar las dependencias.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Configuración
+1. Crear un archivo `.env` en la raíz basado en `.env.example`.
+2. Configurar la variable `VITE_API_URL=http://localhost:8080/api` (Apuntando al BFF).
 
-## React Compiler
+## Ejecución
+- Para iniciar en entorno de desarrollo: `npm run dev`
+- Para compilar a producción: `npm run build`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Pruebas Unitarias
+- Ejecutar pruebas: `npm run test`
+- Generar reporte de cobertura (>60%): `npm run coverage`
